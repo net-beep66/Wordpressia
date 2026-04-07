@@ -1,0 +1,7 @@
+Llama 3.1 → rédaction, SEO, Gutenberg
+
+Qwen 2.5 14B → SQL, WooCommerce, MySQL
+
+Mistral 7B → sécurité, logs, erreurs 500
+
+Mistral‑Small 3.2 → router, classification, tâches rapides

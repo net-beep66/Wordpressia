@@ -1,0 +1,13 @@
+def choose_model(task):
+    task = task.lower()
+
+    if task in ["sql", "mysql", "woocommerce", "database"]:
+        return "qwen2.5:14b"
+
+    if task in ["security", "logs", "error", "500", "audit"]:
+        return "mistral"
+
+    if task in ["classify", "router", "intent"]:
+        return "mistral-small:3.2"
+
+    return "llama3.1"  # modèle par défaut
